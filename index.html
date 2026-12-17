@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chartix — charting DIY</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <span class="logo">◆ Chartix</span>
+      <input id="symbol" list="symbols" spellcheck="false" autocomplete="off" title="Symbole (Entrée pour valider)" />
+      <datalist id="symbols"></datalist>
+      <div id="intervals" class="group"></div>
+      <div class="group">
+        <select id="chartType" title="Type de graphique">
+          <option value="candles">Bougies</option>
+          <option value="line">Ligne</option>
+          <option value="area">Aire</option>
+        </select>
+      </div>
+      <details class="dropdown">
+        <summary>ƒx Indicateurs</summary>
+        <div id="indicators" class="menu"></div>
+      </details>
+      <span id="status" class="status"></span>
+    </header>
+    <main class="layout">
+      <nav id="tools" class="tools"></nav>
+      <section class="chart-wrap">
+        <div id="chart"></div>
+        <div id="legend" class="legend"></div>
+      </section>
+      <aside class="watchlist">
+        <div class="wl-head">
+          <span>Watchlist</span>
+          <button id="wlAdd" title="Ajouter le symbole courant">＋</button>
+        </div>
+        <ul id="wl"></ul>
+      </aside>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

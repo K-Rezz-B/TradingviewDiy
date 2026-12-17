@@ -1,0 +1,31 @@
+{
+  "name": "chartix",
+  "version": "1.0.0",
+  "description": "Plateforme de charting DIY basée sur lightweight-charts",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/K-Rezz-B/TradingviewDiy.git"
+  },
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/K-Rezz-B/TradingviewDiy/issues"
+  },
+  "homepage": "https://github.com/K-Rezz-B/TradingviewDiy#readme",
+  "dependencies": {
+    "lightweight-charts": "^5.4.0"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  },
+  "private": true,
+  "type": "module"
+}
